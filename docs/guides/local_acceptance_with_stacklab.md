@@ -18,7 +18,7 @@ StackLab
 Run:
 
 ```bash
-cd /home/home/p/g/n/stack_lab
+cd ../stack_lab
 mix stack_lab.tre_lane_check \
   --receipt-file /tmp/stack-lab-tre-lane.json
 ```

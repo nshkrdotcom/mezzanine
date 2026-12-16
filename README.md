@@ -143,7 +143,7 @@ modules directly.
 The Synapse conformance receipt is produced from StackLab:
 
 ```bash
-cd /home/home/p/g/n/stack_lab
+cd ../stack_lab
 MIX_ENV=test mix stack_lab.synapse.staged_live.v1 --json
 ```
 
@@ -341,12 +341,12 @@ the `temporal` CLI as the implementation runbook.
 
 ## Native Temporal development substrate
 
-Temporal runtime development is managed from `/home/home/p/g/n/mezzanine` through the repo-owned `just` workflow, not by manually starting ad hoc Temporal processes.
+Temporal runtime development is managed from `mezzanine` through the repo-owned `just` workflow, not by manually starting ad hoc Temporal processes.
 
 Use:
 
 ```bash
-cd /home/home/p/g/n/mezzanine
+cd "$(git rev-parse --show-toplevel)"
 just dev-up
 just dev-status
 just dev-logs
@@ -385,8 +385,8 @@ Operational rules:
   operation classes, manifest refs, credential lease refs, and product-neutral
   subject kinds.
 - GitHub or Linear live-provider checks belong to product or lower-adapter
-  commands. When a Mezzanine path is exercised through such a command, prefix
-  it with `~/scripts/with_bash_secrets`.
+  commands. When a Mezzanine path is exercised through such a command, configure
+  provider credentials first.
 - Local development uses `mix deps.get`, `mix ci`, package-local tests, and the
   repo-owned `just dev-up` Temporal workflow when Temporal is required.
 - Evidence is emitted through lifecycle/workflow/runtime tests, ConfigRegistry

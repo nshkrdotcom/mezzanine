@@ -36,11 +36,7 @@ Mezzanine changes must keep these obligations green:
 
 Mezzanine stores credential lease refs and binding data, not raw provider
 credentials. Live GitHub or Linear commands are invoked through product or
-lower-adapter acceptance paths and must be prefixed with:
-
-```bash
-~/scripts/with_bash_secrets
-```
+lower-adapter acceptance paths and require provider credentials.
 
 ## Tenant, Observability, And Replay
 

@@ -69,7 +69,7 @@ Receipt and operator state surfaces include:
 Temporal development is repo-owned:
 
 ```bash
-cd /home/home/p/g/n/mezzanine
+cd "$(git rev-parse --show-toplevel)"
 just dev-up
 just dev-status
 just dev-logs
